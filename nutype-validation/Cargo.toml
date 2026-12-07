@@ -1,0 +1,10 @@
+[package]
+name = "nutype-validation"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+nutype = { version = "0.8", features = ["rust_decimal"] }
+rust_decimal = "1.43.0"
+thiserror = "2"

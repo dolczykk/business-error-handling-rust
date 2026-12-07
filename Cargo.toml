@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "explicit-errors",
+    "thiserror-anyhow",
+    "garde-validation",
+    "nutype-validation",
+]
+resolver = "3"
